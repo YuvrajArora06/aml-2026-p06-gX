@@ -84,11 +84,12 @@ components and classification accuracy.
 
 | Name | Enrolment Number | GitHub Username |
 |---|---|---|
-| Yuvraj Arora | [Enrolment Number] | YuvrajArora06 |
-| [Member 2] | [Enrolment Number] | [GitHub Username] |
-| [Member 3] | [Enrolment Number] | [GitHub Username] |
-| [Member 4] | [Enrolment Number] | [GitHub Username] |
-| [Member 5] | [Enrolment Number] | [GitHub Username] |
+| Yuvraj Arora | 590027847 | YuvrajArora06 |
+| Chirag Manha | 590028236 | chirag-code15 |
+| Arnav Rungta | 590027960 | arnavrungta |
+| Jivankit | 590028302 | jivankit |
+| Shourya Agarwal | 590021656 | Shourya-Agarwal |
+| Dharmik Lavri | 590021520 | DharmikLavri |
 
 ## Current Status
 
