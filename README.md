@@ -3,7 +3,7 @@
 **Course:** Applied Machine Learning (CSAI2017P)  
 **Semester:** Autumn 2026  
 **Theme:** P06 — Clothing-item recognition with classical machine learning  
-**Group:** [Group Number]
+**Group:** Yuvraj's Arora (God's Plan)
 
 ## Project Overview
 
