@@ -90,7 +90,7 @@ components and classification accuracy.
 | Jivankit | 590028302 | jivankit |
 | Shourya Agarwal | 590021656 | Shourya-Agarwal |
 | Dharmik Lavri | 590021520 | DharmikLavri |
-
+| krishna Grover | 590023545 | itskrixhna32 |
 ## Current Status
 
 **Phase A — Project setup**
